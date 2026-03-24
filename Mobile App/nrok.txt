@@ -1,0 +1,2 @@
+ngrok config add-authtoken 2uCHunzQVYV35biHrjzNUvOtEMn_7xBT6K7xr2fQn17zLeVFy
+ngrok http --url=sensible-troll-cleanly.ngrok-free.app 80
